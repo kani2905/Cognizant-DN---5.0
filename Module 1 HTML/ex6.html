@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Event Handling</title>
+</head>
+
+<body>
+
+    <h2>Event Feedback</h2>
+
+    <label>Phone Number:</label>
+
+    <input type="text"
+        id="phone"
+        onblur="validatePhone()">
+
+    <br><br>
+
+    <label>Select Event:</label>
+
+    <select id="event"
+        onchange="showFee()">
+
+        <option value="">Select</option>
+        <option value="100">Music Night</option>
+        <option value="150">Food Festival</option>
+        <option value="50">Sports Day</option>
+
+    </select>
+
+    <p id="fee"></p>
+
+    <button onclick="showMessage()">
+        Submit
+    </button>
+
+    <br><br>
+
+    <img src="event.jpg"
+        width="200"
+        ondblclick="enlargeImage(this)">
+
+    <br><br>
+
+    <textarea id="feedback"
+        onkeyup="countCharacters()"
+        placeholder="Enter feedback"></textarea>
+
+    <p>Characters: <span id="count">0</span></p>
+
+    <script>
+
+        function validatePhone() {
+
+            let phone =
+                document.getElementById("phone").value;
+
+            if (phone.length != 10 || isNaN(phone)) {
+
+                alert("Enter valid phone number");
+            }
+        }
+
+        function showFee() {
+
+            let fee =
+                document.getElementById("event").value;
+
+            document.getElementById("fee").innerHTML =
+                "Event Fee: ₹" + fee;
+        }
+
+        function showMessage() {
+
+            alert("Feedback submitted successfully");
+        }
+
+        function enlargeImage(img) {
+
+            img.style.width = "350px";
+        }
+
+        function countCharacters() {
+
+            let text =
+                document.getElementById("feedback").value;
+
+            document.getElementById("count").innerHTML =
+                text.length;
+        }
+
+    </script>
+
+</body>
+
+</html>

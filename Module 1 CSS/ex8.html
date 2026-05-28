@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Box Model Example</title>
+
+    <style>
+
+        .eventCard {
+
+            border: 3px solid blue;
+
+            padding: 20px;
+
+            margin: 20px;
+
+            width: 300px;
+        }
+
+        input:focus {
+
+            outline: 3px solid red;
+        }
+
+        .hiddenBox {
+
+            visibility: hidden;
+        }
+
+        .noneBox {
+
+            display: none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="eventCard">
+
+        <h2>Music Night</h2>
+
+        <p>Enjoy music and entertainment.</p>
+
+    </div>
+
+    <input type="text"
+        placeholder="Enter Name">
+
+    <div class="hiddenBox">
+        Hidden using visibility:hidden
+    </div>
+
+    <div class="noneBox">
+        Hidden using display:none
+    </div>
+
+</body>
+
+</html>

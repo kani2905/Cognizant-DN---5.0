@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Debugging Example</title>
+</head>
+
+<body>
+
+    <h2>Debugging Example</h2>
+
+    <button onclick="calculateFee()">
+        Calculate Event Fee
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+
+        function calculateFee() {
+
+            let participants = 5;
+
+            let feePerPerson = 100;
+
+            let total =
+                participants * feePerPerson;
+
+            console.log("Participants:", participants);
+
+            console.log("Fee Per Person:", feePerPerson);
+
+            console.log("Total Fee:", total);
+
+            document.getElementById("result").innerHTML =
+                "Total Fee: ₹" + total;
+        }
+
+    </script>
+
+</body>
+
+</html>
